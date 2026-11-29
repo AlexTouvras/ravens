@@ -4,7 +4,7 @@ Heimdall’s video index. One note per topic. Prefer this over searching YouTube
 
 Consumers match from this catalog — see [docs/consumers.md](../docs/consumers.md). Fitness joins on `Coach library:` lines; motivate on slug; parenting on `stage`.
 
-Last updated: 2026-11-22
+Last updated: 2026-11-29
 
 | Domain | Slug | Intent | Stage | Status |
 |--------|------|--------|-------|--------|
@@ -63,5 +63,6 @@ Last updated: 2026-11-22
 | parenting | [infant-cues](parenting/infant-cues.md) | how-to | age-2-8w | active |
 | parenting | [newborn-visitors](parenting/newborn-visitors.md) | how-to | age-2-8w | active |
 | parenting | [read-with-baby](parenting/read-with-baby.md) | how-to | age-2-8w | active |
+| parenting | [eye-drops](parenting/eye-drops.md) | how-to | age-2-8w | active |
 
-Household `age-2-8w` how-tos added 2026-11-22: Lullaby Trust visitor animation (`m9_VGg0qxOQ`, 2:07, THANKS) and Cincinnati Children’s SHARE/STEP book sharing (`iCDMKSZwrps`, 2:43). No labour hunt. Fitness W6 form-check and motivate URLs were oEmbed-live; no URL refresh. Prior parenting `primary_url`s were oEmbed-live. Vitamin D drops, nail cutting, and routine eye wiping still have no clip that clears the 2–12 minute public-health demo gate. Väestöliitto nails are 1:34 and eye wiping is 1:11. South Warwickshire reverse pressure softening `H2_iiPP160Y` (3:28) shows the holds and has an empty description, so it stays uncatalogued. Väestöliitto calm-crying `9OZc49v7GXw` (5:26) is a seated midwife talk.
+Household `age-2-8w` how-to added 2026-11-29: Medicines for Children eye drops (`T-g91ED6psU`, 2:44). The leaflet that embeds that film puts one prescribed drop in a baby’s inner corner. Ointment companion `edxSjIvIlTE` (2:39) stays in that note, not a second file. No labour hunt. Fitness W6 form-check and motivate URLs were oEmbed-live; no URL refresh. Prior parenting `primary_url`s were oEmbed-live. Vitamin D drops, nail cutting, and routine outer-to-inner eye wiping still have no clip that clears the 2–12 minute public-health demo gate. The NHS vitamin page is text only and stops drops above 500 ml of formula, which is not the Finnish reduce table. HSE nail steps have no film. Väestöliitto nails are 1:34 and eye wiping is 1:11.
