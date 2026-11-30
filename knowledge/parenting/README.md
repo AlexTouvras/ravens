@@ -1,7 +1,7 @@
 ---
 schema: ravens.domain-hub/v1
 domain: parenting
-updated: 2026-11-09
+updated: 2026-11-30
 status: active
 ---
 
@@ -37,7 +37,7 @@ Durable notes for household to read (not a week-plan):
 - A tight-looking infant tongue-tie waits for latch practice; do not cut preventively; a lip-tie does not change breastfeeding mechanics — [fi-infant-tongue-tie-wait-latch](./fi-infant-tongue-tie-wait-latch.md)
 - Infant oral thrush (pale tongue/cheek coatings) is usually harmless; local antifungal drops when needed; boil or replace recurring dummies — [fi-infant-oral-thrush-dummy](./fi-infant-oral-thrush-dummy.md)
 - Spit-up is normal when growth is fine; projectile vomiting at 3 weeks–2 months needs a doctor — [fi-infant-spit-up-pyloric-stenosis](./fi-infant-spit-up-pyloric-stenosis.md)
-- Milk-only infants may stool several times a day or every 5–7 days; straining then a normal stool is not constipation — [fi-infant-milk-stool-not-constipation](./fi-infant-milk-stool-not-constipation.md)
+- Milk-only infants may stool several times a day or every 5–7 days; straining then a normal stool is not constipation; repeated blood streaks can occur without disease when the baby is otherwise well, and blood or clots still mean a doctor — [fi-infant-milk-stool-not-constipation](./fi-infant-milk-stool-not-constipation.md)
 - Milia / baby acne / cradle cap are usually harmless; navel warmth or blisters need same-day care; diaper rash over a week or cratered needs neuvola — [fi-infant-skin-navel-diaper-rash](./fi-infant-skin-navel-diaper-rash.md)
 - Blocked tear ducts often start at **2–4 weeks**; inner-corner massage **4–5×/day** and mention it at neuvola; heavy pus needs prescribed drops — [fi-infant-blocked-tear-duct](./fi-infant-blocked-tear-duct.md)
 - Jaundice can linger through 4–6 weeks — [fi-newborn-jaundice-phototherapy](./fi-newborn-jaundice-phototherapy.md)
@@ -75,7 +75,7 @@ Related, other domains: infant feeding-safety here, not `food/`; postpartum acti
 | fi-infant-tongue-tie-wait-latch | Finland — a tight-looking infant tongue-tie is not a preventive cut; give latch practice time; a lip-tie does not change breastfeeding | 2026-09-14 | active |
 | fi-infant-oral-thrush-dummy | Finland — infant oral thrush is usually harmless; treat with local antifungal drops if needed and boil recurring dummies | 2026-09-13 | active |
 | fi-infant-spit-up-pyloric-stenosis | Finland — spit-up is normal when growth is fine; projectile vomiting at 3 weeks–2 months needs a doctor | 2026-09-09 | active |
-| fi-infant-milk-stool-not-constipation | Finland — milk-only infants may stool several times a day or every 5–7 days; straining then a normal stool is not constipation | 2026-09-14 | active |
+| fi-infant-milk-stool-not-constipation | Finland — milk-only infants may stool several times a day or every 5–7 days; straining then a normal stool is not constipation | 2026-11-30 | active |
 | fi-infant-skin-navel-diaper-rash | Finland — milia, baby acne, and cradle cap are usually harmless; navel warmth or blisters need care | 2026-09-11 | active |
 | fi-infant-blocked-tear-duct | Finland — infant blocked tear ducts often start at 2–4 weeks; massage 4–5 times a day and mention it at neuvola | 2026-09-12 | active |
 | fi-postpartum-depression-two-week-neuvola | Finland — baby blues should ease in about two weeks; go to neuvola if low mood is still daily or is severe | 2026-09-12 | active |
@@ -107,6 +107,7 @@ Related, other domains: infant feeding-safety here, not `food/`; postpartum acti
 
 | Date | Change |
 |------|--------|
+| 2026-11-30 | Updated KNOW-parenting-fi-infant-milk-stool-not-constipation from FIND-20261130-003 (Terveyskirjasto/Duodecim 3 Nov 2026: a milk-only baby who is otherwise well can have repeated blood streaks without an underlying disease). The same page still lists blood or clots as a doctor visit. Streak sentence is not a home rule to watch visible blood. Frequency and straining lines unchanged. Not toddler, school-age, or the 4–6 month complementary-food paragraph. Current stage unchanged. |
 | 2026-11-09 | Updated SIG-20261019-004 from FIND-20261109-004 (LUVN 9 Nov 2026 6:00: more influenza vaccines after the delivery delays; bookable times available; entitled people should book soon; free examples include children under 7). The notice does not withdraw the 12 Oct December close-contact instruction. Same season — no second SIG. Not an infant dose schedule. Rotavirus and five-in-one notes unchanged. Current stage unchanged. |
 | 2026-10-19 | Opened SIG-20261019-004 from FIND-20261019-005 (LUVN 12 Oct 2026: close contacts of someone especially susceptible to severe influenza book December; existing bookings stay; delay is the injectable vaccine; nasal spray for 2–6-year-olds unaffected). This season’s booking window — not the rotavirus 2/3/5-month note and not the five-in-one 3/5/12-month note. Current stage unchanged. |
 | 2026-10-12 | Promoted KNOW-parenting-fi-infant-dtap-ipv-hib-3-5-12m from FIND-20261012-007 (THL: injectable five-in-one at 3, 5 and 12 months; fallback gaps 2 months then 4 months; accelerated start from 6 weeks only if the series must move up, third dose still at 12 months; defer fever). Schedule only — not a home-injection protocol, not the oral rotavirus 2/3/5-month note, and not stem-cell or neurology clinician gates. Current stage unchanged. Expired SIG-20260906-001 (AAP tummy-time 15–30 min by 7 weeks) — 8 Oct window passed; US minute quota stays off the Finnish tummy-time note. |

@@ -1,7 +1,7 @@
 ---
 schema: ravens.domain-hub/v1
 domain: finance
-updated: 2026-11-23
+updated: 2026-11-30
 status: active
 ---
 
@@ -15,10 +15,9 @@ _(none yet — monthly performance themes stay signals until a durable construct
 
 ## Active signals
 
-- [SIG-20261109-004](../../signals/SIG-20261109-004.md) — Tokmanni 2026 revenue EUR 1,780–1,830 million; comparable EBIT EUR 75–90 million
-- [SIG-20261109-005](../../signals/SIG-20261109-005.md) — Kempower 2026 revenue growth about 5%; operative EBIT below 2025
 - [SIG-20261116-003](../../signals/SIG-20261116-003.md) — Oriola 2026 adjusted EBITDA at the 2025 level or higher (EUR 35.1 million)
 - [SIG-20261123-006](../../signals/SIG-20261123-006.md) — Enersense 2026 adjusted EBITDA EUR 15–18 million
+- [SIG-20261130-002](../../signals/SIG-20261130-002.md) — Wetteri withdraws 2026 guidance; working capital does not cover 12 months without new financing
 
 ## Note index
 
@@ -30,6 +29,7 @@ _(none yet — monthly performance themes stay signals until a durable construct
 
 | Date | Change |
 |------|--------|
+| 2026-11-30 | Opened SIG-20261130-002 from FIND-20261130-006 (Wetteri 23 Nov inside information: 2026 guidance withdrawn; working capital not enough for 12 months without new financing). Single official action — not a stock setup or a position. The company’s outlook page restates the withdrawal. The 24 Nov interim date has passed and was not opened. Expired SIG-20261109-004 (Tokmanni) and SIG-20261109-005 (Kempower) — 23 Nov window passed; no further print. Left SIG-20261116-003 watching on its 2026-11-30 expiry date. |
 | 2026-11-23 | Opened SIG-20261123-006 from FIND-20261123-008 (Enersense 18 Nov inside information: 2026 adjusted EBITDA EUR 15–18 million, previously EUR 19–23 million). Single official action — not a stock setup or a position. Financial statements on 17 Feb 2027 stay a later finding. Expired SIG-20261102-001 (Tieto) and SIG-20261102-002 (ECB/Fed holds) — 16 Nov window passed; no further print and no new rate decision. Left SIG-20261109-004 and SIG-20261109-005 watching on their 2026-11-23 expiry date. |
 | 2026-11-16 | Opened SIG-20261116-003 from FIND-20261116-004 (Oriola 11 Nov inside information: 2026 adjusted EBITDA at the same level as or higher than 2025, EUR 35.1 million; previous 25 Feb outlook was an increase). Single official action — not a stock setup or a position. Financial statements on 23 Feb 2027 stay a later finding. Expired SIG-20261109-006 (Raisio 10 Nov interim date passed; no further print). Left SIG-20261102-001 and SIG-20261102-002 watching on their 2026-11-16 expiry date. |
 | 2026-11-09 | Opened SIG-20261109-004 from FIND-20261109-006 (Tokmanni 5 Nov inside information: 2026 revenue EUR 1,780–1,830 million, comparable EBIT EUR 75–90 million; 6 Nov business review restates the ranges). Opened SIG-20261109-005 from FIND-20261109-007 (Kempower 3 Nov inside information: revenue growth about 5%, operative EBIT below 2025; 4 Nov interim report restates the outlook). Opened SIG-20261109-006 from FIND-20261109-008 (Raisio 6 Nov: net sales flat with 2025, comparable EBIT flat or slightly lower; interim report 10 Nov). Each is its own official action. None is a stock setup or a position. Expired SIG-20261026-004 (WISA first trade 2 Nov passed) and SIG-20261026-005 (Nokia dividend payment 5 Nov passed). |

@@ -1,7 +1,7 @@
 ---
 schema: ravens.domain-hub/v1
 domain: ai-agents
-updated: 2026-11-23
+updated: 2026-11-30
 status: active
 ---
 
@@ -18,6 +18,7 @@ Frameworks, protocols (MCP / A2A), and Cursor agent patterns that change deliver
 
 - [SIG-20260908-001](../../signals/SIG-20260908-001.md) — Microsoft Agent Framework Python 1.26.0 requires Copilot CLI 1.0.85 and a 30-second Hyperlight budget
 - [SIG-20261116-001](../../signals/SIG-20261116-001.md) — Pydantic AI 2.69.0 folds RequestInput into HandleDeferredToolCalls
+- [SIG-20261130-001](../../signals/SIG-20261130-001.md) — Pydantic AI 2.77.0 skips a missing skill library and rejects some GPT tool calls before send
 
 ## Note index
 
@@ -30,6 +31,7 @@ Frameworks, protocols (MCP / A2A), and Cursor agent patterns that change deliver
 
 | Date | Change |
 |------|--------|
+| 2026-11-30 | Opened SIG-20261130-001 from FIND-20261130-001 (pydantic-ai v2.77.0: `Skills(...)` skips a missing library path unless `missing_directories='error'`; GPT-5.4 and GPT-5.6 tool calls with reasoning on raise `ModelRequestRejectedError` before send). New skill-path and fallback contract — does not change SIG-20261116-001. Logged FIND-20261130-004 on SIG-20260908-001: Microsoft says the repository stays offline and the evaluate pin stays 1.26.0. Expiry date is today. Left watching. The supply-chain hold is SIG-20261123-004. |
 | 2026-11-23 | Updated SIG-20261116-001 from FIND-20261123-001 — pydantic-ai v2.69.0 folds `RequestInput` into `HandleDeferredToolCalls`; the handler can take a resume token. 2.68.0 max_tokens fallback unchanged. Same approval path — no second SIG. Harness 0.70.0 event-loop fixes are SIG-20261123-005. Logged on SIG-20260908-001 that PyPI 1.26.1 and 1.26.2 were a credential stealer (SIG-20261123-004); the evaluate pin stays 1.26.0. |
 | 2026-11-16 | Updated SIG-20260908-001 from FIND-20261116-001 — raised the evaluate pin from microsoft/agent-framework python-1.25.0 to python-1.26.0 (Copilot CLI 1.0.85 or later, or startup fails; Hyperlight guests stop at 30 seconds unless the timeout is raised; experimental memory classes deprecated for removal after 31 Dec 2026; `FileMemoryProvider` does not migrate existing files). 1.25.0 Python 3.11 and MCP discovery contract unchanged. Same pin — no second SIG. Opened SIG-20261116-001 from FIND-20261116-002 (pydantic-ai v2.68.0: `RequestInput` asks for approvals inside the run; `ModelFallback` moves on when `max_tokens` cuts the response). Does not reopen expired SIG-20261019-001. |
 | 2026-11-09 | Updated SIG-20260908-001 from FIND-20261109-001 — raised the evaluate pin from microsoft/agent-framework python-1.24.0 to python-1.25.0 (Python 3.10 can no longer install; Python 3.11 or later required; MCP discovery capped at 100 pages and 1,000 items; framework-owned request timeout 30 seconds; live workflow sessions bound to one authorization scope; declarative handlers open a fresh MCP session per call). 1.24.0 approval-mode and Redis-index contract unchanged. Same pin — no second SIG. Expired SIG-20261019-001 (Pydantic AI ApprovalReviewer) — 2 Nov window passed; no named-consumer adoption; v2.66.0 schema advisory is SIG-20261109-003 and does not reopen this approval path. |
