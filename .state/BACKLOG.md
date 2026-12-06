@@ -41,6 +41,7 @@
 - [x] Heimdall weekly 2026-11-15 — household `age-2-8w` how-to `infant-cues` (no labour hunt; fitness and parenting URLs still live; vitamin D, nail cutting, and eye wiping still gaps)
 - [x] Heimdall weekly 2026-11-22 — household `age-2-8w` how-tos `newborn-visitors` / `read-with-baby` (no labour hunt; fitness and prior parenting URLs still live; vitamin D, nail cutting, and eye wiping still gaps)
 - [x] Heimdall weekly 2026-11-29 — household `age-2-8w` how-to `eye-drops` (no labour hunt; fitness and prior parenting URLs still live; vitamin D, nail cutting, and routine eye wiping still gaps)
+- [x] Heimdall weekly 2026-12-06 — household `age-2-8w` how-tos `finger-feeding` / `baby-rolling` (no labour hunt; fitness URLs still live; vitamin D, nail cutting, routine eye wiping, and reverse pressure softening still gaps)
 - [x] Huginn standing prompt + playbook: scan every watchlist domain; week-of-life is parenting query shape only (2026-09-06)
 - [x] Week-of-life planning out of ravens — gather for household by age-bucket; `coming-week` superseded (2026-09-06)
 - [x] Stocks watchlist section: mid/long buy setups under finance (2026-10-20)

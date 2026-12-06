@@ -2,7 +2,7 @@
 
 Topics Heimdall may catalog. Separate from Huginn’s `watchlist.md` on purpose — news and videos are different jobs.
 
-Last reviewed: 2026-11-29
+Last reviewed: 2026-12-06
 
 v1 domains: **fitness** and **parenting** only.
 
@@ -86,6 +86,8 @@ Current catalogued slugs (restaged 2026-09-06; filled 2026-09-13; filled 2026-09
 | newborn-visitors | `age-2-8w` | how-to — wash hands; visitors do not kiss (catalogued 2026-11-22) |
 | read-with-baby | `age-2-8w` | how-to — SHARE/STEP book sharing from birth (catalogued 2026-11-22) |
 | eye-drops | `age-2-8w` | how-to — prescribed drop in the inner corner (catalogued 2026-11-29) |
+| finger-feeding | `age-2-8w` | how-to — small expressed-milk feeds with a syringe (catalogued 2026-12-06) |
+| baby-rolling | `age-2-8w` | how-to — start every sleep on the back once rolling begins (catalogued 2026-12-06) |
 
 Prefer THL, neuvola, Kela, NHS, AAP, WHO, Global Health Media. Finnish-language official clips are welcome. Skip wonder-weeks and sleep-training wars.
 
