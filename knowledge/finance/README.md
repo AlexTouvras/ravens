@@ -1,7 +1,7 @@
 ---
 schema: ravens.domain-hub/v1
 domain: finance
-updated: 2026-11-30
+updated: 2026-12-07
 status: active
 ---
 
@@ -15,9 +15,10 @@ _(none yet — monthly performance themes stay signals until a durable construct
 
 ## Active signals
 
-- [SIG-20261116-003](../../signals/SIG-20261116-003.md) — Oriola 2026 adjusted EBITDA at the 2025 level or higher (EUR 35.1 million)
 - [SIG-20261123-006](../../signals/SIG-20261123-006.md) — Enersense 2026 adjusted EBITDA EUR 15–18 million
 - [SIG-20261130-002](../../signals/SIG-20261130-002.md) — Wetteri withdraws 2026 guidance; working capital does not cover 12 months without new financing
+- [SIG-20261207-004](../../signals/SIG-20261207-004.md) — Merus Power 2026 sales above EUR 70 million and EBITDA EUR 3–4.5 million
+- [SIG-20261207-005](../../signals/SIG-20261207-005.md) — Admicom 2026 ARR growth 9–11% after Propeller; revenue and EBITDA bands narrowed
 
 ## Note index
 
@@ -29,6 +30,7 @@ _(none yet — monthly performance themes stay signals until a durable construct
 
 | Date | Change |
 |------|--------|
+| 2026-12-07 | Opened SIG-20261207-004 from FIND-20261207-006 (Merus Power 2 Dec inside information: 2026 net sales above EUR 70 million, EBITDA EUR 3–4.5 million; previous 5 Feb guide was EUR 2–4 million). Opened SIG-20261207-005 from FIND-20261207-007 (Admicom 7 Dec inside information: ARR growth 9–11% after Propeller Studios; revenue growth narrowed to 3–5%; adjusted EBITDA narrowed to 32–34% of revenue; organic ARR missed). Each is its own official action. Neither is a stock setup or a position. Expired SIG-20261116-003 (Oriola) — 30 Nov window passed; no further print. Left SIG-20261123-006 watching on its 2026-12-07 expiry date. |
 | 2026-11-30 | Opened SIG-20261130-002 from FIND-20261130-006 (Wetteri 23 Nov inside information: 2026 guidance withdrawn; working capital not enough for 12 months without new financing). Single official action — not a stock setup or a position. The company’s outlook page restates the withdrawal. The 24 Nov interim date has passed and was not opened. Expired SIG-20261109-004 (Tokmanni) and SIG-20261109-005 (Kempower) — 23 Nov window passed; no further print. Left SIG-20261116-003 watching on its 2026-11-30 expiry date. |
 | 2026-11-23 | Opened SIG-20261123-006 from FIND-20261123-008 (Enersense 18 Nov inside information: 2026 adjusted EBITDA EUR 15–18 million, previously EUR 19–23 million). Single official action — not a stock setup or a position. Financial statements on 17 Feb 2027 stay a later finding. Expired SIG-20261102-001 (Tieto) and SIG-20261102-002 (ECB/Fed holds) — 16 Nov window passed; no further print and no new rate decision. Left SIG-20261109-004 and SIG-20261109-005 watching on their 2026-11-23 expiry date. |
 | 2026-11-16 | Opened SIG-20261116-003 from FIND-20261116-004 (Oriola 11 Nov inside information: 2026 adjusted EBITDA at the same level as or higher than 2025, EUR 35.1 million; previous 25 Feb outlook was an increase). Single official action — not a stock setup or a position. Financial statements on 23 Feb 2027 stay a later finding. Expired SIG-20261109-006 (Raisio 10 Nov interim date passed; no further print). Left SIG-20261102-001 and SIG-20261102-002 watching on their 2026-11-16 expiry date. |

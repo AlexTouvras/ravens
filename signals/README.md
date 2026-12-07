@@ -6,24 +6,29 @@ Short-lived watch items produced by **Muninn**. See [docs/contracts/signal.md](.
 
 | ID | Domain | Title | Priority | Expires |
 |----|--------|-------|----------|---------|
-| [SIG-20260908-001](./SIG-20260908-001.md) | ai-agents | Microsoft Agent Framework Python 1.26.0 — Copilot CLI 1.0.85 and a 30-second Hyperlight budget | p2 | 2026-11-30 |
 | [SIG-20261019-004](./SIG-20261019-004.md) | parenting | LUVN — more influenza vaccine has arrived; close-contact December booking is not restated | p2 | 2026-12-31 |
 | [SIG-20261109-001](./SIG-20261109-001.md) | data-bi | microsoft/skills-for-fabric 0.3.23 — plan-cli edits Fabric Plan items; policy changes still need approval | p2 | 2026-12-07 |
-| [SIG-20261109-002](./SIG-20261109-002.md) | career | Veikkaus Data Scientist and Senior Data Scientist, Helsinki — apply by 30 Nov | p1 | 2026-11-30 |
 | [SIG-20261116-001](./SIG-20261116-001.md) | ai-agents | Pydantic AI 2.69.0 folds RequestInput into HandleDeferredToolCalls | p2 | 2026-12-07 |
-| [SIG-20261116-002](./SIG-20261116-002.md) | career | Neste Development Manager, SCM Digitalization, Espoo — apply by 30 Nov | p1 | 2026-11-30 |
-| [SIG-20261116-003](./SIG-20261116-003.md) | finance | Oriola now allows 2026 adjusted EBITDA to be flat with 2025 | p2 | 2026-11-30 |
 | [SIG-20261123-001](./SIG-20261123-001.md) | data-bi | Power BI Copilot defaults flip on 8 Dec 2026; standalone and App Copilot retire 15 Jan 2027 | p2 | 2027-01-31 |
 | [SIG-20261123-002](./SIG-20261123-002.md) | data-bi | TEXTCONTAINS needs a full-text index at compatibility level 1708 | p2 | 2026-12-07 |
 | [SIG-20261123-003](./SIG-20261123-003.md) | career | Alexandria Data & Analytics Lead, Helsinki — apply by 13 Dec | p1 | 2026-12-13 |
-| [SIG-20261123-004](./SIG-20261123-004.md) | security | PyPI agent-framework 1.26.1 and 1.26.2 were a credential stealer; stay on 1.26.0 | p1 | 2026-12-14 |
+| [SIG-20261123-004](./SIG-20261123-004.md) | security | PyPI agent-framework 1.26.1 and 1.26.2 were a credential stealer; repo is public again; stay on 1.26.0 | p1 | 2026-12-14 |
 | [SIG-20261123-005](./SIG-20261123-005.md) | security | Pydantic AI Harness 0.70.0 fixes two event-loop stalls in secret redaction and ANSI stripping | p2 | 2026-12-07 |
 | [SIG-20261123-006](./SIG-20261123-006.md) | finance | Enersense cuts 2026 adjusted EBITDA guidance to EUR 15–18 million | p2 | 2026-12-07 |
 | [SIG-20261130-001](./SIG-20261130-001.md) | ai-agents | Pydantic AI 2.77.0 skips a missing skill library and rejects some GPT tool calls before send | p2 | 2026-12-14 |
 | [SIG-20261130-002](./SIG-20261130-002.md) | finance | Wetteri withdraws 2026 guidance; working capital does not cover 12 months without new financing | p2 | 2026-12-14 |
+| [SIG-20261207-001](./SIG-20261207-001.md) | ai-agents | Pydantic AI 2.79.0 defaults Pax permission mode to auto | p2 | 2026-12-21 |
+| [SIG-20261207-002](./SIG-20261207-002.md) | ai-agents | ADK Python 2.16.0 freezes Workflow retry_config and bounds the default A2A task store | p2 | 2026-12-21 |
+| [SIG-20261207-003](./SIG-20261207-003.md) | ai-agents | Agent Framework durable Schema 2.0.0 crashes a v1 worker that receives a v2 session | p2 | 2026-12-21 |
+| [SIG-20261207-004](./SIG-20261207-004.md) | finance | Merus Power raises 2026 guidance to sales above EUR 70 million and EBITDA of EUR 3–4.5 million | p2 | 2026-12-21 |
+| [SIG-20261207-005](./SIG-20261207-005.md) | finance | Admicom lifts 2026 ARR guidance to 9–11% after Propeller and narrows revenue and EBITDA | p2 | 2026-12-21 |
 
 Archived (expired/dropped/promoted):
 
+- [SIG-20261116-003](./SIG-20261116-003.md) — Oriola 2026 adjusted EBITDA at the 2025 level or higher, expired 2026-12-07 (30 Nov window passed; no further print)
+- [SIG-20261116-002](./SIG-20261116-002.md) — Neste Development Manager, SCM Digitalization, expired 2026-12-07 (30 Nov deadline passed)
+- [SIG-20261109-002](./SIG-20261109-002.md) — Veikkaus Data Scientist and Senior Data Scientist, expired 2026-12-07 (30 Nov deadline passed)
+- [SIG-20260908-001](./SIG-20260908-001.md) — Microsoft Agent Framework Python 1.26.0 evaluate pin, expired 2026-12-07 (30 Nov window passed; repo reopen stays on SIG-20261123-004)
 - [SIG-20261109-005](./SIG-20261109-005.md) — Kempower 2026 revenue growth and operative EBIT, expired 2026-11-30 (23 Nov window passed; no further print)
 - [SIG-20261109-004](./SIG-20261109-004.md) — Tokmanni 2026 revenue and comparable EBIT, expired 2026-11-30 (23 Nov window passed; no further print)
 - [SIG-20261109-003](./SIG-20261109-003.md) — Pydantic AI 2.46–2.65 schema expansion, expired 2026-11-30 (23 Nov window passed; no 2.66.0 floor note; v2.77.0 is SIG-20261130-001)

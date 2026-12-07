@@ -1,7 +1,7 @@
 ---
 schema: ravens.domain-hub/v1
 domain: ai-agents
-updated: 2026-11-30
+updated: 2026-12-07
 status: active
 ---
 
@@ -16,9 +16,11 @@ Frameworks, protocols (MCP / A2A), and Cursor agent patterns that change deliver
 
 ## Active signals
 
-- [SIG-20260908-001](../../signals/SIG-20260908-001.md) — Microsoft Agent Framework Python 1.26.0 requires Copilot CLI 1.0.85 and a 30-second Hyperlight budget
 - [SIG-20261116-001](../../signals/SIG-20261116-001.md) — Pydantic AI 2.69.0 folds RequestInput into HandleDeferredToolCalls
 - [SIG-20261130-001](../../signals/SIG-20261130-001.md) — Pydantic AI 2.77.0 skips a missing skill library and rejects some GPT tool calls before send
+- [SIG-20261207-001](../../signals/SIG-20261207-001.md) — Pydantic AI 2.79.0 defaults Pax permission mode to auto
+- [SIG-20261207-002](../../signals/SIG-20261207-002.md) — ADK Python 2.16.0 freezes Workflow retry_config and bounds the default A2A task store
+- [SIG-20261207-003](../../signals/SIG-20261207-003.md) — Agent Framework durable Schema 2.0.0 crashes a v1 worker that receives a v2 session
 
 ## Note index
 
@@ -31,6 +33,7 @@ Frameworks, protocols (MCP / A2A), and Cursor agent patterns that change deliver
 
 | Date | Change |
 |------|--------|
+| 2026-12-07 | Opened SIG-20261207-001 from FIND-20261207-001 (pydantic-ai v2.79.0: Pax permission mode defaults to `auto`; `Coder` turns `DetectLoops` and `WrapUpAtLimits` on; `long_running=True` tools run in the background by default). New default-mode contract — does not change SIG-20261116-001 or SIG-20261130-001. Opened SIG-20261207-002 from FIND-20261207-002 (google/adk-python v2.16.0: assigning `Workflow.retry_config` after construction raises `ValidationError`; default A2A task store drops finished tasks after 1 hour). Does not reopen expired SIG-20260912-001 or SIG-20261005-001. Opened SIG-20261207-003 from FIND-20261207-003 (durable extension GA: a v1 worker crashes parsing a Schema `2.0.0` session on a shared entity name; new sessions use `dafx-v2-` until v1 drains). Does not change the PyPI hold. Expired SIG-20260908-001 — 30 Nov window passed; no newer feature pin. The repository reopen stays on SIG-20261123-004. Left SIG-20261116-001 watching on its 2026-12-07 expiry date. |
 | 2026-11-30 | Opened SIG-20261130-001 from FIND-20261130-001 (pydantic-ai v2.77.0: `Skills(...)` skips a missing library path unless `missing_directories='error'`; GPT-5.4 and GPT-5.6 tool calls with reasoning on raise `ModelRequestRejectedError` before send). New skill-path and fallback contract — does not change SIG-20261116-001. Logged FIND-20261130-004 on SIG-20260908-001: Microsoft says the repository stays offline and the evaluate pin stays 1.26.0. Expiry date is today. Left watching. The supply-chain hold is SIG-20261123-004. |
 | 2026-11-23 | Updated SIG-20261116-001 from FIND-20261123-001 — pydantic-ai v2.69.0 folds `RequestInput` into `HandleDeferredToolCalls`; the handler can take a resume token. 2.68.0 max_tokens fallback unchanged. Same approval path — no second SIG. Harness 0.70.0 event-loop fixes are SIG-20261123-005. Logged on SIG-20260908-001 that PyPI 1.26.1 and 1.26.2 were a credential stealer (SIG-20261123-004); the evaluate pin stays 1.26.0. |
 | 2026-11-16 | Updated SIG-20260908-001 from FIND-20261116-001 — raised the evaluate pin from microsoft/agent-framework python-1.25.0 to python-1.26.0 (Copilot CLI 1.0.85 or later, or startup fails; Hyperlight guests stop at 30 seconds unless the timeout is raised; experimental memory classes deprecated for removal after 31 Dec 2026; `FileMemoryProvider` does not migrate existing files). 1.25.0 Python 3.11 and MCP discovery contract unchanged. Same pin — no second SIG. Opened SIG-20261116-001 from FIND-20261116-002 (pydantic-ai v2.68.0: `RequestInput` asks for approvals inside the run; `ModelFallback` moves on when `max_tokens` cuts the response). Does not reopen expired SIG-20261019-001. |

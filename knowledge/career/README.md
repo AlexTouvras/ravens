@@ -1,7 +1,7 @@
 ---
 schema: ravens.domain-hub/v1
 domain: career
-updated: 2026-11-30
+updated: 2026-12-07
 status: active
 ---
 
@@ -16,8 +16,6 @@ FI/EU analytics, risk, BI leadership, and technology-delivery market signals for
 
 ## Active signals
 
-- [SIG-20261109-002](../../signals/SIG-20261109-002.md) — Veikkaus Data Scientist and Senior Data Scientist, Helsinki — apply by 30 Nov
-- [SIG-20261116-002](../../signals/SIG-20261116-002.md) — Neste Development Manager, SCM Digitalization, Espoo — apply by 30 Nov
 - [SIG-20261123-003](../../signals/SIG-20261123-003.md) — Alexandria Data & Analytics Lead, Helsinki — apply by 13 Dec
 
 ## Note index
@@ -31,6 +29,7 @@ FI/EU analytics, risk, BI leadership, and technology-delivery market signals for
 
 | Date | Change |
 |------|--------|
+| 2026-12-07 | Expired SIG-20261109-002 (Veikkaus Data Scientist pair) and SIG-20261116-002 (Neste Development Manager) — 30 Nov 2026 deadlines passed; neither was refiled. Neither became knowledge. Warehouse-pairing note unchanged. Alexandria stays open through 13 Dec. |
 | 2026-11-30 | Left SIG-20261109-002 (Veikkaus) and SIG-20261116-002 (Neste) watching. Both close 30 Nov 2026, which is today, and the inbox did not refile them. Warehouse-pairing note unchanged. |
 | 2026-11-23 | Opened SIG-20261123-003 from FIND-20261123-005 (Alexandria Data & Analytics Lead, Helsinki, full-time permanent hybrid, Power BI and Fabric/Databricks/Snowflake, apply by 13 Dec 2026). Single ad — not knowledge. Does not change the Veikkaus or Neste signals or the warehouse-pairing note. |
 | 2026-11-16 | Opened SIG-20261116-002 from FIND-20261116-003 (Neste Development Manager, SCM Digitalization, Espoo, full-time permanent, Power BI named as an example of SCM data governance, apply by 30 Nov 2026). Single ad — not knowledge. Does not change the Veikkaus signal or the warehouse-pairing note. |

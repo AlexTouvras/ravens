@@ -1,7 +1,7 @@
 ---
 schema: ravens.domain-hub/v1
 domain: data-bi
-updated: 2026-11-30
+updated: 2026-12-07
 status: active
 ---
 
@@ -47,6 +47,7 @@ Microsoft Fabric, Power BI / PBIR, semantic models, and analytics patterns used 
 
 | Date | Change |
 |------|--------|
+| 2026-12-07 | Left SIG-20261109-001 and SIG-20261123-002 watching. Both expire today. Inbox says skills-for-fabric is still v0.3.23 and sqlbi.com/articles yielded no new article. Direct Lake, UDF, and calculation-contract notes unchanged. |
 | 2026-11-30 | Updated SIG-20261123-001 from FIND-20261130-002 (Microsoft Learn living page: Microsoft Copilot tenant setting turns on by default on 8 Dec 2026; standalone turns off by default the same day; standalone and App Copilot retire 15 Jan 2027; report pane is not part of that retirement). Same retirement — no second SIG. Does not change the read-only Copilot setting, the Direct Lake prefer-rule, or the semantic-view half of the signal. |
 | 2026-11-23 | Updated SIG-20261109-001 from FIND-20261123-002 — raised the evaluate pin from skills-for-fabric 0.3.21 to 0.3.23 (`plan-cli` edits Fabric Plan items and does not calculate new figures; `fabric-policies-cli` runs only after approval). 0.3.21 ontology-cli contract unchanged. Same repo — no second SIG. Opened SIG-20261123-001 from FIND-20261123-003 (November 2026 Learn page: standalone and app-scoped Copilot end in January 2027; semantic views in preview publish a read-only Direct Lake model). Does not change the read-only Copilot setting or the Direct Lake prefer-rule. Opened SIG-20261123-002 from FIND-20261123-004 (SQLBI 16 Nov: `TEXTCONTAINS` needs `fullTextIndexingBehavior` at compat 1708; still in preview). Does not change the UDF or calculation-contract notes. Expired SIG-20261026-001 (DAX Lib MCP 0.2.0) — 16 Nov window passed; no newer pin. |
 | 2026-11-16 | Left SIG-20261026-001 watching on its 2026-11-16 expiry date. Inbox says daxlib/daxlib-mcp is still v0.2.0. UDF, calculation-contract, and authoring-MCP notes unchanged. |
