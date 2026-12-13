@@ -4,7 +4,7 @@ Heimdall’s video index. One note per topic. Prefer this over searching YouTube
 
 Consumers match from this catalog — see [docs/consumers.md](../docs/consumers.md). Fitness joins on `Coach library:` lines; motivate on slug; parenting on `stage`.
 
-Last updated: 2026-12-06
+Last updated: 2026-12-13
 
 | Domain | Slug | Intent | Stage | Status |
 |--------|------|--------|-------|--------|
@@ -66,5 +66,6 @@ Last updated: 2026-12-06
 | parenting | [eye-drops](parenting/eye-drops.md) | how-to | age-2-8w | active |
 | parenting | [finger-feeding](parenting/finger-feeding.md) | how-to | age-2-8w | active |
 | parenting | [baby-rolling](parenting/baby-rolling.md) | how-to | age-2-8w | active |
+| parenting | [cup-feeding](parenting/cup-feeding.md) | how-to | age-2-8w | active |
 
-Household `age-2-8w` how-tos added 2026-12-06: Royal Berkshire finger feeding with a syringe (`JPwcU93VpEY`, 2:58) and Lullaby Trust rolling (`7YV_xN_6VPo`, 2:36). The trust page’s syringe link `d4KQULz9u5Q` did not resolve; the live film of that title is the catalog URL. Association of Breastfeeding Mothers `qApa6i3XFMo` (2:16) stays in the finger-feeding note, not a second file. The sleeping-position page embeds a 1:34 position film (`YQ0g3YwL8do`); the longer rolling film is the catalog URL. No labour hunt. Fitness W6 form-check and motivate URLs were oEmbed-live; no URL refresh. Prior parenting `primary_url`s were oEmbed-live (56/56). Vitamin D drops, nail cutting, routine outer-to-inner eye wiping, and reverse pressure softening still have no clip that clears the gate. The NHS vitamin page is text only and stops drops above 500 ml of formula, which is not the Finnish reduce table. HSE nail steps have no film. Väestöliitto nails are 1:34 and eye wiping is 1:11. South Warwickshire reverse pressure softening (`H2_iiPP160Y`, 3:28) still has an empty YouTube description; the Sherwood Forest leaflet that links it does not print the hand count. Do not copy the HSE count-to-50 onto that film.
+Household `age-2-8w` how-to added 2026-12-13: LA Lactation cup feeding (`X2t57eNGMEs`, 2:07). The camera shows a medicine cup at the lip, and the description says the baby laps and milk is not poured. Royal Berkshire’s about-20 ml cup cap stays the household volume. The film’s half-ounce burp line does not. Royal Free London does not recommend cup feeding at home. No labour hunt. Fitness W6 form-check and motivate URLs were oEmbed-live; no URL refresh. Prior parenting `primary_url`s were oEmbed-live (58/58). Vitamin D drops, nail cutting, routine outer-to-inner eye wiping, and reverse pressure softening still have no clip that clears the gate. The NHS vitamin page is text only and stops drops above 500 ml of formula, which is not the Finnish reduce table. HSE nail steps have no film. Väestöliitto nails are 1:34 and eye wiping is 1:11. South Warwickshire reverse pressure softening (`H2_iiPP160Y`, 3:28) still has an empty YouTube description. Sandwell’s nipple-shield film (`p2dK9tAaHY0`, 7:06) shows a model and names a fitting section; the trust page still does not print the fit. Global Health Media increasing milk supply (`M_NLHiasZok`, 7:23) still has no printed step list on the publisher page. Irwin Army saline drops (`qPYSP0YrahA`) still do not print a drop count.

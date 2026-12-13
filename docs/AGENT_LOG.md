@@ -4,6 +4,11 @@
 
 <!-- New entries go below -->
 
+### 2026-12-13 — Heimdall weekly watch fill
+
+- **Built:** One household `age-2-8w` how-to in `watch/parenting/` (`cup-feeding`). Sight table + `watch/README.md` refreshed. Fitness form-check / motivate and prior parenting URLs oEmbed-live (58/58); no labour hunt; no Slack. Left gaps: vitamin D drops, nail cutting, routine eye wiping, reverse pressure softening, a printed nipple-shield fit, and printed increasing-milk-supply steps.
+- **Why:** Weekly Heimdall fill. Existing sight slugs already had live notes. The cup skill named on the Royal Berkshire finger-feeding leaflet now has its own film and note. The film’s half-ounce burp line stays off the household volume.
+
 ### 2026-11-01 — Heimdall weekly watch fill
 
 - **Built:** Two household `age-2-8w` how-tos in `watch/parenting/` (`baby-swaddle`, `skin-to-skin`). Sight table + `watch/README.md` refreshed. Fitness form-check / motivate URLs oEmbed-live; no labour hunt; no Slack. Left gaps: vitamin D drops, nail cutting, and routine eye wiping (still no 2–12 min public-health demo that matches Ruokavirasto dosing, a printed nail cut, or the Finnish outer-to-inner tap-water wipe).

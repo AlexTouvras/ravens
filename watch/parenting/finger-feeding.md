@@ -36,7 +36,7 @@ Backup, named in that leaflet: Association of Breastfeeding Mothers `qApa6i3XFMo
 
 - Temporary small volumes while a baby is sleepy, not yet latching, or breastfeeding is still getting going. Ask a midwife until the feel is familiar. Everyday bottles stay on [responsive-bottle-feeding](./responsive-bottle-feeding.md) and [formula-feed](./formula-feed.md). Latch stays on [newborn-latch](./newborn-latch.md). Hand expression stays on [hand-expression](./hand-expression.md).
 - The leaflet says cup or finger feeding can also carry formula, and the steps it prints are for expressed breast milk. Neuvola wins on the day.
-- Do not pour milk into the mouth. Cup feeding in that leaflet is a different skill: the baby laps, the cup stays on the lower lip, and the printed cap is about 20 ml. This film is the syringe.
+- Do not pour milk into the mouth. Cup feeding in that leaflet is a different skill: the baby laps, the cup stays on the lower lip, and the printed cap is about 20 ml. That skill is [cup-feeding](./cup-feeding.md). This film is the syringe.
 - A baby who is not actively waking for feeds by 72 hours of age needs urgent care. That line is the leaflet’s early-days rule.
 - **UK** Royal Berkshire leaflet. Not a diagnosis. Do not invent a birth date or change Current stage. Do not compute week of life.
 
@@ -44,4 +44,4 @@ Backup, named in that leaflet: Association of Breastfeeding Mothers `qApa6i3XFMo
 
 - Stage: `age-2-8w` (hub Current stage)
 - Knowledge: [fi-infant-milk-supply-dummy](../../knowledge/parenting/fi-infant-milk-supply-dummy.md)
-- Sibling: [hand-expression](./hand-expression.md), [breastmilk-storage](./breastmilk-storage.md), [enough-milk](./enough-milk.md), [responsive-bottle-feeding](./responsive-bottle-feeding.md)
+- Sibling: [cup-feeding](./cup-feeding.md), [hand-expression](./hand-expression.md), [breastmilk-storage](./breastmilk-storage.md), [enough-milk](./enough-milk.md), [responsive-bottle-feeding](./responsive-bottle-feeding.md)
