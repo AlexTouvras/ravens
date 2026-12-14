@@ -1,7 +1,7 @@
 ---
 schema: ravens.domain-hub/v1
 domain: data-bi
-updated: 2026-12-07
+updated: 2026-12-14
 status: active
 ---
 
@@ -24,9 +24,8 @@ Microsoft Fabric, Power BI / PBIR, semantic models, and analytics patterns used 
 
 ## Active signals
 
-- [SIG-20261109-001](../../signals/SIG-20261109-001.md) — skills-for-fabric 0.3.23 adds `plan-cli`; policy changes still need approval
+- [SIG-20261109-001](../../signals/SIG-20261109-001.md) — skills-for-fabric 0.3.25 authors Data Agent templates on the agent, not the model
 - [SIG-20261123-001](../../signals/SIG-20261123-001.md) — Copilot tenant defaults flip on 8 Dec 2026; standalone and App Copilot retire 15 Jan 2027
-- [SIG-20261123-002](../../signals/SIG-20261123-002.md) — TEXTCONTAINS needs a full-text index at compatibility level 1708
 
 ## Note index
 
@@ -47,6 +46,7 @@ Microsoft Fabric, Power BI / PBIR, semantic models, and analytics patterns used 
 
 | Date | Change |
 |------|--------|
+| 2026-12-14 | Updated SIG-20261109-001 from FIND-20261214-001 — raised the evaluate pin from skills-for-fabric 0.3.23 to 0.3.25 (`context-authoring-cli` in `fabric-iq` authors semantic-model topics and Data Agent SQL/DAX/KQL templates; templates are saved on the Data Agent, not the model; Python 3 and Azure CLI, no PowerShell required). 0.3.23 plan-cli and 0.3.21 ontology-cli contracts unchanged. v0.3.24 is the prior tag the same day. Same repo — no second SIG. Does not reopen expired SIG-20260907-001. Expired SIG-20261123-002 (TEXTCONTAINS) — 7 Dec window passed; preview limits unchanged. Direct Lake, UDF, and calculation-contract notes unchanged. |
 | 2026-12-07 | Left SIG-20261109-001 and SIG-20261123-002 watching. Both expire today. Inbox says skills-for-fabric is still v0.3.23 and sqlbi.com/articles yielded no new article. Direct Lake, UDF, and calculation-contract notes unchanged. |
 | 2026-11-30 | Updated SIG-20261123-001 from FIND-20261130-002 (Microsoft Learn living page: Microsoft Copilot tenant setting turns on by default on 8 Dec 2026; standalone turns off by default the same day; standalone and App Copilot retire 15 Jan 2027; report pane is not part of that retirement). Same retirement — no second SIG. Does not change the read-only Copilot setting, the Direct Lake prefer-rule, or the semantic-view half of the signal. |
 | 2026-11-23 | Updated SIG-20261109-001 from FIND-20261123-002 — raised the evaluate pin from skills-for-fabric 0.3.21 to 0.3.23 (`plan-cli` edits Fabric Plan items and does not calculate new figures; `fabric-policies-cli` runs only after approval). 0.3.21 ontology-cli contract unchanged. Same repo — no second SIG. Opened SIG-20261123-001 from FIND-20261123-003 (November 2026 Learn page: standalone and app-scoped Copilot end in January 2027; semantic views in preview publish a read-only Direct Lake model). Does not change the read-only Copilot setting or the Direct Lake prefer-rule. Opened SIG-20261123-002 from FIND-20261123-004 (SQLBI 16 Nov: `TEXTCONTAINS` needs `fullTextIndexingBehavior` at compat 1708; still in preview). Does not change the UDF or calculation-contract notes. Expired SIG-20261026-001 (DAX Lib MCP 0.2.0) — 16 Nov window passed; no newer pin. |

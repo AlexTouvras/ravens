@@ -1,7 +1,7 @@
 ---
 schema: ravens.domain-hub/v1
 domain: security
-updated: 2026-12-07
+updated: 2026-12-14
 status: active
 ---
 
@@ -15,8 +15,8 @@ Secrets, auth, privacy, and local-vs-cloud handling for named consumers (JARVIS,
 
 ## Active signals
 
-- [SIG-20261123-004](../../signals/SIG-20261123-004.md) — PyPI agent-framework 1.26.1 and 1.26.2 were a credential stealer; the repo is public again and the hold is still 1.26.0
-- [SIG-20261123-005](../../signals/SIG-20261123-005.md) — Pydantic AI Harness 0.70.0 fixes two event-loop stalls
+- [SIG-20261123-004](../../signals/SIG-20261123-004.md) — PyPI agent-framework latest is 1.27.0; the written hold is still 1.26.0
+- [SIG-20261214-001](../../signals/SIG-20261214-001.md) — Pydantic AI Harness 0.80.0 patches a high private-address egress bypass
 
 ## Note index
 
@@ -28,6 +28,7 @@ Secrets, auth, privacy, and local-vs-cloud handling for named consumers (JARVIS,
 
 | Date | Change |
 |------|--------|
+| 2026-12-14 | Updated SIG-20261123-004 from FIND-20261214-002 (PyPI latest is agent-framework 1.27.0, uploaded 8 Dec, not yanked; 1.26.1 and 1.26.2 still have no files; the 25 Nov post still says pin `agent-framework==1.26.0` and does not name 1.27.0). Same hold — no second SIG. Does not reopen expired SIG-20260908-001. Opened SIG-20261214-001 from FIND-20261214-003 (GHSA-7rc6-jpf2-2wcw, high: `PlaywrightBrowser` and `CDPBrowser` egress skips some requests to private addresses; affected harness 0.24.0–0.79.0; patched in 0.80.0; a network filter is still required for paths the patch does not cover). Does not replace the expired 0.70.0 stall watch. Expired SIG-20261123-005 — 7 Dec window passed; no named-consumer pin. github-mcp pin unchanged. |
 | 2026-12-07 | Updated SIG-20261123-004 from FIND-20261207-004 (Microsoft’s 25 Nov post now says the repository was made public again on 11/30/2026; issues and pull requests stay disabled; pin remains `agent-framework==1.26.0`). Same hold — no second SIG. Does not reopen expired SIG-20260908-001. Dropped FIND-20261207-005 (modelcontextprotocol/servers v2.7.0 names mcp-server-git 2026.12.5 as a patched line). No named consumer runs that reference git server. Does not change the github-mcp pin or SIG-20261123-005. Left SIG-20261123-005 watching on its 2026-12-07 expiry date. |
 | 2026-11-30 | Updated SIG-20261123-004 from FIND-20261130-004 (Microsoft 25 Nov: repository stays unavailable with no timeline; pin `agent-framework==1.26.0` if 1.26.1 and 1.26.2 were not installed; malicious code was in the packages, not the repo). Same incident — no second SIG. Does not raise SIG-20260908-001. Dropped FIND-20261130-005 (GHSA-wm3r-gc4c-q7qg, low, CVSS 3.7: `PlaywrightBrowser` default private-address block misses deprecated `fec0::/10`; patched in harness 0.74.0). Low-severity advisory with no named-consumer pin of `PlaywrightBrowser`. Does not replace SIG-20261123-005. Expired SIG-20261109-003 — 23 Nov window passed; no 2.66.0 floor note. github-mcp pin unchanged. |
 | 2026-11-23 | Opened SIG-20261123-004 from FIND-20261123-006 (Wiz: PyPI `agent-framework` 1.26.1 and 1.26.2 were a credential stealer and are gone; 1.26.0 remains the safe pin; `.pth` runs on interpreter start). Does not raise SIG-20260908-001. Opened SIG-20261123-005 from FIND-20261123-007 (GHSA-5m5q-5qj4-gx9h and GHSA-m4cr-m4qc-9hh3: harness JWT redaction and `strip_ansi=True` can stall the event loop; patched in 0.70.0). Does not replace SIG-20261109-003. Left SIG-20261109-003 watching on its 2026-11-23 expiry date. github-mcp pin unchanged. |

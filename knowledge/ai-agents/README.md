@@ -1,7 +1,7 @@
 ---
 schema: ravens.domain-hub/v1
 domain: ai-agents
-updated: 2026-12-07
+updated: 2026-12-14
 status: active
 ---
 
@@ -16,7 +16,6 @@ Frameworks, protocols (MCP / A2A), and Cursor agent patterns that change deliver
 
 ## Active signals
 
-- [SIG-20261116-001](../../signals/SIG-20261116-001.md) — Pydantic AI 2.69.0 folds RequestInput into HandleDeferredToolCalls
 - [SIG-20261130-001](../../signals/SIG-20261130-001.md) — Pydantic AI 2.77.0 skips a missing skill library and rejects some GPT tool calls before send
 - [SIG-20261207-001](../../signals/SIG-20261207-001.md) — Pydantic AI 2.79.0 defaults Pax permission mode to auto
 - [SIG-20261207-002](../../signals/SIG-20261207-002.md) — ADK Python 2.16.0 freezes Workflow retry_config and bounds the default A2A task store
@@ -33,6 +32,7 @@ Frameworks, protocols (MCP / A2A), and Cursor agent patterns that change deliver
 
 | Date | Change |
 |------|--------|
+| 2026-12-14 | Expired SIG-20261116-001 — 7 Dec window passed; no named-consumer adoption of HandleDeferredToolCalls. Inbox did not file pydantic-ai v2.81.0 as a change to that path or to SIG-20261130-001. Harness egress 0.80.0 is SIG-20261214-001 on the security hub and does not change these contracts. Left SIG-20261130-001 watching; expiry is today. ADK 2.16.1 and LangGraph 1.3.3 were not filed. |
 | 2026-12-07 | Opened SIG-20261207-001 from FIND-20261207-001 (pydantic-ai v2.79.0: Pax permission mode defaults to `auto`; `Coder` turns `DetectLoops` and `WrapUpAtLimits` on; `long_running=True` tools run in the background by default). New default-mode contract — does not change SIG-20261116-001 or SIG-20261130-001. Opened SIG-20261207-002 from FIND-20261207-002 (google/adk-python v2.16.0: assigning `Workflow.retry_config` after construction raises `ValidationError`; default A2A task store drops finished tasks after 1 hour). Does not reopen expired SIG-20260912-001 or SIG-20261005-001. Opened SIG-20261207-003 from FIND-20261207-003 (durable extension GA: a v1 worker crashes parsing a Schema `2.0.0` session on a shared entity name; new sessions use `dafx-v2-` until v1 drains). Does not change the PyPI hold. Expired SIG-20260908-001 — 30 Nov window passed; no newer feature pin. The repository reopen stays on SIG-20261123-004. Left SIG-20261116-001 watching on its 2026-12-07 expiry date. |
 | 2026-11-30 | Opened SIG-20261130-001 from FIND-20261130-001 (pydantic-ai v2.77.0: `Skills(...)` skips a missing library path unless `missing_directories='error'`; GPT-5.4 and GPT-5.6 tool calls with reasoning on raise `ModelRequestRejectedError` before send). New skill-path and fallback contract — does not change SIG-20261116-001. Logged FIND-20261130-004 on SIG-20260908-001: Microsoft says the repository stays offline and the evaluate pin stays 1.26.0. Expiry date is today. Left watching. The supply-chain hold is SIG-20261123-004. |
 | 2026-11-23 | Updated SIG-20261116-001 from FIND-20261123-001 — pydantic-ai v2.69.0 folds `RequestInput` into `HandleDeferredToolCalls`; the handler can take a resume token. 2.68.0 max_tokens fallback unchanged. Same approval path — no second SIG. Harness 0.70.0 event-loop fixes are SIG-20261123-005. Logged on SIG-20260908-001 that PyPI 1.26.1 and 1.26.2 were a credential stealer (SIG-20261123-004); the evaluate pin stays 1.26.0. |

@@ -7,14 +7,9 @@ Short-lived watch items produced by **Muninn**. See [docs/contracts/signal.md](.
 | ID | Domain | Title | Priority | Expires |
 |----|--------|-------|----------|---------|
 | [SIG-20261019-004](./SIG-20261019-004.md) | parenting | LUVN — more influenza vaccine has arrived; close-contact December booking is not restated | p2 | 2026-12-31 |
-| [SIG-20261109-001](./SIG-20261109-001.md) | data-bi | microsoft/skills-for-fabric 0.3.23 — plan-cli edits Fabric Plan items; policy changes still need approval | p2 | 2026-12-07 |
-| [SIG-20261116-001](./SIG-20261116-001.md) | ai-agents | Pydantic AI 2.69.0 folds RequestInput into HandleDeferredToolCalls | p2 | 2026-12-07 |
+| [SIG-20261109-001](./SIG-20261109-001.md) | data-bi | microsoft/skills-for-fabric 0.3.25 authors Data Agent templates on the agent, not the model | p2 | 2026-12-28 |
 | [SIG-20261123-001](./SIG-20261123-001.md) | data-bi | Power BI Copilot defaults flip on 8 Dec 2026; standalone and App Copilot retire 15 Jan 2027 | p2 | 2027-01-31 |
-| [SIG-20261123-002](./SIG-20261123-002.md) | data-bi | TEXTCONTAINS needs a full-text index at compatibility level 1708 | p2 | 2026-12-07 |
-| [SIG-20261123-003](./SIG-20261123-003.md) | career | Alexandria Data & Analytics Lead, Helsinki — apply by 13 Dec | p1 | 2026-12-13 |
-| [SIG-20261123-004](./SIG-20261123-004.md) | security | PyPI agent-framework 1.26.1 and 1.26.2 were a credential stealer; repo is public again; stay on 1.26.0 | p1 | 2026-12-14 |
-| [SIG-20261123-005](./SIG-20261123-005.md) | security | Pydantic AI Harness 0.70.0 fixes two event-loop stalls in secret redaction and ANSI stripping | p2 | 2026-12-07 |
-| [SIG-20261123-006](./SIG-20261123-006.md) | finance | Enersense cuts 2026 adjusted EBITDA guidance to EUR 15–18 million | p2 | 2026-12-07 |
+| [SIG-20261123-004](./SIG-20261123-004.md) | security | PyPI agent-framework latest is 1.27.0; the written hold is still 1.26.0 | p1 | 2026-12-28 |
 | [SIG-20261130-001](./SIG-20261130-001.md) | ai-agents | Pydantic AI 2.77.0 skips a missing skill library and rejects some GPT tool calls before send | p2 | 2026-12-14 |
 | [SIG-20261130-002](./SIG-20261130-002.md) | finance | Wetteri withdraws 2026 guidance; working capital does not cover 12 months without new financing | p2 | 2026-12-14 |
 | [SIG-20261207-001](./SIG-20261207-001.md) | ai-agents | Pydantic AI 2.79.0 defaults Pax permission mode to auto | p2 | 2026-12-21 |
@@ -22,9 +17,18 @@ Short-lived watch items produced by **Muninn**. See [docs/contracts/signal.md](.
 | [SIG-20261207-003](./SIG-20261207-003.md) | ai-agents | Agent Framework durable Schema 2.0.0 crashes a v1 worker that receives a v2 session | p2 | 2026-12-21 |
 | [SIG-20261207-004](./SIG-20261207-004.md) | finance | Merus Power raises 2026 guidance to sales above EUR 70 million and EBITDA of EUR 3–4.5 million | p2 | 2026-12-21 |
 | [SIG-20261207-005](./SIG-20261207-005.md) | finance | Admicom lifts 2026 ARR guidance to 9–11% after Propeller and narrows revenue and EBITDA | p2 | 2026-12-21 |
+| [SIG-20261214-001](./SIG-20261214-001.md) | security | Pydantic AI Harness 0.80.0 patches a high private-address egress bypass | p2 | 2026-12-28 |
+| [SIG-20261214-002](./SIG-20261214-002.md) | finance | Fed raises the funds-rate target to 4–4.25 percent | p2 | 2026-12-28 |
+| [SIG-20261214-003](./SIG-20261214-003.md) | finance | Ponsse expects 2026 operating profit slightly below the 2025 result of EUR 41.6 million | p2 | 2026-12-28 |
+| [SIG-20261214-004](./SIG-20261214-004.md) | finance | Suominen expects 2026 comparable EBITDA below the 2025 result of EUR 12.6 million | p2 | 2026-12-28 |
 
 Archived (expired/dropped/promoted):
 
+- [SIG-20261123-006](./SIG-20261123-006.md) — Enersense 2026 adjusted EBITDA EUR 15–18 million, expired 2026-12-14 (7 Dec window passed; no further print)
+- [SIG-20261123-005](./SIG-20261123-005.md) — Pydantic AI Harness 0.70.0 event-loop stalls, expired 2026-12-14 (7 Dec window passed; 0.80.0 egress is SIG-20261214-001)
+- [SIG-20261123-003](./SIG-20261123-003.md) — Alexandria Data & Analytics Lead, expired 2026-12-14 (13 Dec deadline passed)
+- [SIG-20261123-002](./SIG-20261123-002.md) — TEXTCONTAINS full-text index, expired 2026-12-14 (7 Dec window passed; preview unchanged)
+- [SIG-20261116-001](./SIG-20261116-001.md) — Pydantic AI 2.69.0 HandleDeferredToolCalls, expired 2026-12-14 (7 Dec window passed; no adoption)
 - [SIG-20261116-003](./SIG-20261116-003.md) — Oriola 2026 adjusted EBITDA at the 2025 level or higher, expired 2026-12-07 (30 Nov window passed; no further print)
 - [SIG-20261116-002](./SIG-20261116-002.md) — Neste Development Manager, SCM Digitalization, expired 2026-12-07 (30 Nov deadline passed)
 - [SIG-20261109-002](./SIG-20261109-002.md) — Veikkaus Data Scientist and Senior Data Scientist, expired 2026-12-07 (30 Nov deadline passed)
